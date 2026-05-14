@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPN Protection | Arkilo Elite Security</title>
+    <meta name="description"
+        content="Stay invisible and stream without limits. Arkilo's VPN solutions provide military-grade encryption and ultra-fast global servers.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-only">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" style="height: 40px; border-radius: 8px; margin-right: 10px;">
+                Arkilo
+            </a>
+            
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="subscription.html"><i class="fas fa-tv"></i> IPTV Subscription</a></li>
+                        <li><a href="vpn.html"><i class="fas fa-shield-alt"></i> VPN Protection</a></li>
+                        <li><a href="rebrand.html"><i class="fas fa-wand-magic-sparkles"></i> App Rebranding</a></li>
+                        <li><a href="app-development.html"><i class="fas fa-code"></i> App Development</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="reseller-panel.html"><i class="fas fa-users"></i> Reseller Panel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Company Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Company <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Right Actions (Moved inside menu for mobile, pushed right on desktop) -->
+                <li class="nav-actions-container">
+                    <div class="nav-actions">
+                        <div class="lang-selector">
+                            <button class="lang-btn">
+                                <i class="fas fa-globe"></i>
+                                <span>English</span>
+                                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                            </button>
+                        </div>
+                        <a href="contact.html?subject=trial" class="btn btn-primary btn-trial">Request Trial <i class="fas fa-paper-plane"></i></a>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- Shared Language Dropdown -->
+            <div class="lang-dropdown" id="langDropdown">
+                <div class="lang-option" data-lang="en">English</div>
+                <div class="lang-option" data-lang="es">Spanish</div>
+                <div class="lang-option" data-lang="fr">French</div>
+                <div class="lang-option" data-lang="it">Italian</div>
+                <div class="lang-option" data-lang="pt">Portuguese</div>
+                <div class="lang-option" data-lang="ar">Arabic</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="header-badge">SECURITY FIRST</div>
+            <h1>Our Premium <span class="text-gradient">VPN Apps</span></h1>
+            <p>Tailored security for every device and every streaming need. Protect your privacy with military-grade encryption.</p>
+        </div>
+    </header>
+
+    <!-- VPN Solutions Grid -->
+    <section class="vpn-showcase section-padding">
+        <div class="container">
+
+            <div class="vpn-premium-grid">
+                <!-- IPvanish -->
+                <div class="vpn-premium-card animate-on-scroll" style="text-align: center; background: rgba(255,255,255,0.03); border-radius: 24px; padding: 25px;">
+                    <div class="vpn-visual" style="margin-bottom: 20px;">
+                        <div class="carousel-container" id="ipvanish-carousel" style="height: 200px; border-radius: 16px; background: #000; position: relative;">
+                            <img class="ipvanish-image active" src="ipvanish-images/fg.jpg" alt="IPvanish 1" style="object-fit: cover; width: 100%; height: 100%;">
+                            <img class="ipvanish-image" src="ipvanish-images/fgh.jpg" alt="IPvanish 2" style="object-fit: cover; width: 100%; height: 100%;">
+                            <button onclick="changeSlide('ipvanish', -1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-left"></i></button>
+                            <button onclick="changeSlide('ipvanish', 1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="vpn-info">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 8px;">IPvanish VPN</h3>
+                        <div class="card-rating" style="margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-value">5.0</span> <span style="color: var(--text-muted); font-size: 0.8rem;">(1.2k+)</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; min-height: 45px;">The industry standard for speed and global coverage. Perfect for 4K streaming.</p>
+                        <a href="https://wa.me/6281216833353" target="_blank" class="btn btn-primary" style="width: 100%; padding: 15px; border-radius: 16px; font-weight: 700; background: var(--gradient-primary); border: none; color: #1A1921;">Request Access</a>
+                    </div>
+                </div>
+
+                <!-- XC VPN -->
+                <div class="vpn-premium-card animate-on-scroll" style="text-align: center; background: rgba(255,255,255,0.03); border-radius: 24px; padding: 25px;">
+                    <div class="vpn-visual" style="margin-bottom: 20px;">
+                        <div class="carousel-container" id="xcvpn-carousel" style="height: 200px; border-radius: 16px; background: #000; position: relative;">
+                            <img class="xcvpn-image active" src="xc-vpn-images/photo_2025-08-04_08-20-36.jpg" alt="XC VPN 1" style="object-fit: cover; width: 100%; height: 100%;">
+                            <img class="xcvpn-image" src="xc-vpn-images/photo_2025-08-04_08-20-37 (2).jpg" alt="XC VPN 2" style="object-fit: cover; width: 100%; height: 100%;">
+                            <button onclick="changeSlide('xcvpn', -1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-left"></i></button>
+                            <button onclick="changeSlide('xcvpn', 1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="vpn-info">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 8px;">XC VPN</h3>
+                        <div class="card-rating" style="margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span class="rating-value">4.9</span> <span style="color: var(--text-muted); font-size: 0.8rem;">(2.5k+)</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; min-height: 45px;">Lightweight, secure, and built specifically for IPTV users. Zero buffering.</p>
+                        <a href="https://wa.me/6281216833353" target="_blank" class="btn btn-primary" style="width: 100%; padding: 15px; border-radius: 16px; font-weight: 700; background: var(--gradient-primary); border: none; color: #1A1921;">Request Access</a>
+                    </div>
+                </div>
+
+                <!-- PIA VPN -->
+                <div class="vpn-premium-card animate-on-scroll" style="text-align: center; background: rgba(255,255,255,0.03); border-radius: 24px; padding: 25px;">
+                    <div class="vpn-visual" style="margin-bottom: 20px;">
+                        <div class="carousel-container" id="pia-carousel" style="height: 200px; border-radius: 16px; background: #000; position: relative;">
+                            <img class="pia-image active" src="pia/rtyu.jpg" alt="PIA VPN 1" style="object-fit: cover; width: 100%; height: 100%;">
+                            <img class="pia-image" src="pia/tyuk.jpg" alt="PIA VPN 2" style="object-fit: cover; width: 100%; height: 100%;">
+                            <button onclick="changeSlide('pia', -1)" style="position: absolute; left: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-left"></i></button>
+                            <button onclick="changeSlide('pia', 1)" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; background: rgba(0,0,0,0.5); color: white; border: none; cursor: pointer; z-index: 5;"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                    <div class="vpn-info">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 8px;">PIA VPN</h3>
+                        <div class="card-rating" style="margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span class="rating-value">4.8</span> <span style="color: var(--text-muted); font-size: 0.8rem;">(1.8k+)</span>
+                        </div>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 25px; min-height: 45px;">Privacy-first architecture with a strict no-logs policy and advanced encryption.</p>
+                        <a href="https://wa.me/6281216833353" target="_blank" class="btn btn-primary" style="width: 100%; padding: 15px; border-radius: 16px; font-weight: 700; background: var(--gradient-primary); border: none; color: #1A1921;">Request Access</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Features -->
+    <section class="vpn-features section-padding" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2 class="section-title">Built for <span class="text-gradient">Modern Privacy</span></h2>
+            </div>
+            
+            <div class="services-premium-grid">
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">SECURITY</div>
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"><i class="fas fa-lock"></i></div>
+                    <h3>Military Encryption</h3>
+                    <p>AES-256 bit encryption ensures your data remains undecipherable to anyone but you.</p>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge secondary">PERFORMANCE</div>
+                    <div style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Turbo Speeds</h3>
+                    <p>Optimized 10Gbps servers ensure you never experience lag or buffering while watching live TV.</p>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge" style="background: rgba(52, 211, 153, 0.1); color: var(--emerald);">PRIVACY</div>
+                    <div style="font-size: 3rem; color: var(--emerald); margin-bottom: 20px;"><i class="fas fa-eye-slash"></i></div>
+                    <h3>No-Log Policy</h3>
+                    <p>We do not track, collect, or store any of your browsing data or IP history. Ever.</p>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">FREEDOM</div>
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Geo-Freedom</h3>
+                    <p>Access content from any country as if you were physically there. Unlock global catalogs.</p>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge secondary">COMPATIBILITY</div>
+                    <div style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Multi-Platform</h3>
+                    <p>Native apps for Android, iOS, Windows, Mac, and Firestick. Seamless cross-device protection.</p>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge" style="background: rgba(52, 211, 153, 0.1); color: var(--emerald);">SUPPORT</div>
+                    <div style="font-size: 3rem; color: var(--emerald); margin-bottom: 20px;"><i class="fas fa-headset"></i></div>
+                    <h3>Expert Support</h3>
+                    <p>Our dedicated VPN experts are available 24/7 to help you set up and optimize your connection.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-premium" style="background: var(--bg-darker); padding: 100px 0 50px; border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">Arkilo</a>
+                    <p style="color: var(--text-muted); margin-top: 20px;">Elite digital solutions for the bold and the visionary.</p>
+                    <div style="margin-top: 25px; display: flex; gap: 15px;">
+                        <i class="fab fa-telegram" style="font-size: 1.5rem; color: var(--primary);"></i>
+                        <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: var(--secondary);"></i>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="app-development.html">App Dev</a></li>
+                        <li><a href="rebrand.html">Rebranding</a></li>
+                        <li><a href="vpn.html">VPN Network</a></li>
+                        <li><a href="reseller-panel.html">Reseller Panel</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Direct Connect</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="https://t.me/ArkiloSupport"><i class="fab fa-telegram"></i> Telegram Support</a></li>
+                        <li><a href="https://wa.link/3uhcp3" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright" style="margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+                <div>&copy; 2026 Arkilo. All rights reserved.</div>
+                <div style="display: flex; gap: 25px;">
+                    <a href="#" style="color: var(--text-muted);">Privacy</a>
+                    <a href="#" style="color: var(--text-muted);">Terms</a>
+                    <a href="#" style="color: var(--text-muted);">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

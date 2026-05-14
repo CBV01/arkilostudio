@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkilo | Next-Gen Entertainment & Connectivity</title>
+    <meta name="description"
+        content="Arkilo provides elite digital solutions including premium IPTV, military-grade VPNs, and custom app development for the modern era.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" style="height: 40px; border-radius: 8px; margin-right: 10px;">
+                Arkilo
+            </a>
+            
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            
+            <!-- Centered Links -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                
+                <!-- Solutions Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="subscription.html"><i class="fas fa-tv"></i> IPTV Subscription</a></li>
+                        <li><a href="vpn.html"><i class="fas fa-shield-alt"></i> VPN Protection</a></li>
+                        <li><a href="rebrand.html"><i class="fas fa-wand-magic-sparkles"></i> App Rebranding</a></li>
+                        <li><a href="app-development.html"><i class="fas fa-code"></i> App Development</a></li>
+                    </ul>
+                </li>
+
+                <!-- Business Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="reseller-panel.html"><i class="fas fa-users"></i> Reseller Panel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Company Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Company <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Right Actions (Moved inside menu for mobile, pushed right on desktop) -->
+                <li class="nav-actions-container">
+                    <div class="nav-actions">
+                        <div class="lang-selector">
+                            <button class="lang-btn">
+                                <i class="fas fa-globe"></i>
+                                <span>English</span>
+                                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                            </button>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-trial btn-request-trial">Request Trial <i class="fas fa-paper-plane"></i></a>
+                    </div>
+                </li>
+            </ul>
+            
+            <!-- Shared Language Dropdown -->
+            <div class="lang-dropdown" id="langDropdown">
+                <div class="lang-option" data-lang="en">English</div>
+                <div class="lang-option" data-lang="es">Spanish</div>
+                <div class="lang-option" data-lang="fr">French</div>
+                <div class="lang-option" data-lang="it">Italian</div>
+                <div class="lang-option" data-lang="pt">Portuguese</div>
+                <div class="lang-option" data-lang="ar">Arabic</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-new">
+        <div class="hero-background-mesh"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-status-badge animate-on-scroll">
+                    <span class="pulse-dot"></span>
+                    <span data-i18n="hero_badge">✨ The Future of Digital Living</span>
+                </div>
+                <h1 class="hero-title animate-on-scroll">
+                    Premium TV & Global <span class="text-gradient">Entertainment Hub</span>
+                </h1>
+                <p class="hero-description animate-on-scroll" data-i18n="hero_subtitle">
+                    Arkilo leads the next generation of entertainment and security. We deliver elite IPTV experiences, 
+                    unbreakable VPN protection, and world-class rebranding solutions for global ambitious brands.
+                </p>
+                <div class="hero-actions animate-on-scroll">
+                    <a href="#" class="btn btn-primary btn-glow btn-request-trial">
+                        Request Trial <i class="fas fa-paper-plane"></i>
+                    </a>
+                    <a href="https://t.me/ArkiloSupport" class="btn btn-glass">
+                        Get Instant Access <i class="fas fa-bolt"></i>
+                    </a>
+                </div>
+                <div class="hero-trust-mini animate-on-scroll">
+                    <div class="trust-avatars">
+                        <img src="assets/testimonials/sarah_johnson.png" alt="User">
+                        <img src="assets/testimonials/michael_torres.png" alt="User">
+                        <img src="assets/testimonials/alexandra_rivera.png" alt="User">
+                        <div class="avatar-plus">+150k</div>
+                    </div>
+                    <p>Trusted by over 150,000 active users worldwide.</p>
+                </div>
+            </div>
+            <div class="hero-visual animate-on-scroll">
+                <div class="visual-wrapper">
+                    <img src="assets/arkilo/hero_mockup.png" alt="Arkilo Premium Device" class="hero-mockup">
+                    <div class="visual-glow"></div>
+                </div>
+                <div class="floating-card card-1">
+                    <i class="fas fa-shield-alt"></i>
+                    <div>
+                        <span>Secured</span>
+                        <small>Military-Grade</small>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-tv"></i>
+                    <div>
+                        <span>Live 4K</span>
+                        <small>Zero Lag</small>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-bolt"></i>
+                    <div>
+                        <span>Strong8k</span>
+                        <small>Premium Panel</small>
+                    </div>
+                </div>
+                <div class="floating-card card-4">
+                    <i class="fas fa-star"></i>
+                    <div>
+                        <span>B1G Panel</span>
+                        <small>Top Tier</small>
+                    </div>
+                </div>
+                <div class="floating-card card-5">
+                    <i class="fas fa-play-circle"></i>
+                    <div>
+                        <span>Next4k</span>
+                        <small>Elite Stream</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Hub (Redesigned Stats) -->
+    <section class="performance-hub">
+        <div class="container">
+            <div class="hub-container animate-on-scroll">
+                <div class="hub-item">
+                    <div class="hub-icon"><i class="fas fa-users"></i></div>
+                    <div class="hub-text">
+                        <span class="hub-number" data-count="150" data-suffix="K+">0+</span>
+                        <span class="hub-label">Active Users</span>
+                    </div>
+                </div>
+                <div class="hub-divider"></div>
+                <div class="hub-item">
+                    <div class="hub-icon"><i class="fas fa-signal"></i></div>
+                    <div class="hub-text">
+                        <span class="hub-number" data-count="99" data-suffix=".9%">0%</span>
+                        <span class="hub-label">Network Uptime</span>
+                    </div>
+                </div>
+                <div class="hub-divider"></div>
+                <div class="hub-item">
+                    <div class="hub-icon"><i class="fas fa-server"></i></div>
+                    <div class="hub-text">
+                        <span class="hub-number" data-count="60" data-suffix="+">0+</span>
+                        <span class="hub-label">Global Nodes</span>
+                    </div>
+                </div>
+                <div class="hub-divider"></div>
+                <div class="hub-item">
+                    <div class="hub-icon"><i class="fas fa-check-circle"></i></div>
+                    <div class="hub-text">
+                        <span class="hub-number" data-count="100" data-suffix="%">0%</span>
+                        <span class="hub-label">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elite Solutions Bento Grid -->
+    <section class="solutions-bento section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <div class="header-badge">OUR ECOSYSTEM</div>
+                <h2 class="section-title">Elite <span class="text-gradient">Arkilo Solutions</span></h2>
+                <p class="section-subtitle">
+                    We don't just provide services; we build high-performance ecosystems that empower your digital presence.
+                </p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- 1. Flagship: IPTV Subscription (2x2) -->
+                <div class="bento-card card-large animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">FLAGSHIP</div>
+                        <h3>IPTV Subscription <br> Service</h3>
+                        <p>Access 10,000+ channels in stunning 4K. Zero buffering, true stability, and global coverage.</p>
+                        <ul class="card-features">
+                            <li><i class="fas fa-check"></i> 4K UHD Quality</li>
+                            <li><i class="fas fa-check"></i> Anti-Freeze Tech</li>
+                        </ul>
+                        <a href="subscription.html" class="card-link">Explore Channels <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card-visual">
+                        <i class="fas fa-tv visual-icon"></i>
+                    </div>
+                </div>
+
+                <!-- 2. Security: VPN APP (2x1) -->
+                <div class="bento-card card-medium animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Security</div>
+                        <h3>Military-Grade VPN</h3>
+                        <p>Total digital invisibility and unrestricted access.</p>
+                        <a href="vpn.html" class="card-link">Get Protected <i class="fas fa-shield-alt"></i></a>
+                    </div>
+                    <div class="card-visual">
+                        <i class="fas fa-user-secret visual-icon-small"></i>
+                    </div>
+                </div>
+
+                <!-- 3. Infrastructure: Server Setup (1x1) -->
+                <div class="bento-card card-small animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Backend</div>
+                        <h3>XUI.ONE Setup</h3>
+                        <p>Elite server deployment and optimization.</p>
+                        <a href="contact.html" class="card-link">Setup Server</a>
+                    </div>
+                </div>
+
+                <!-- 4. Web: Website Development (1x1) -->
+                <div class="bento-card card-small animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Web</div>
+                        <h3>Web Dev</h3>
+                        <p>High-performance web ecosystems.</p>
+                        <a href="contact.html" class="card-link">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- 5. Branding: App Rebranding (1x1) -->
+                <div class="bento-card card-small animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Branding</div>
+                        <h3>IPTV Rebrand</h3>
+                        <p>Custom UI for your brand.</p>
+                        <a href="rebrand.html" class="card-link">Start Now</a>
+                    </div>
+                </div>
+
+                <!-- 6. Development: IPTV App Dev (1x1) -->
+                <div class="bento-card card-small animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Dev</div>
+                        <h3>IPTV App Dev</h3>
+                        <p>Native app solutions.</p>
+                        <a href="app-development.html" class="card-link">Build App</a>
+                    </div>
+                </div>
+
+                <!-- 7. Growth: Reseller Panels (2x1) -->
+                <div class="bento-card card-medium animate-on-scroll">
+                    <div class="card-content">
+                        <div class="card-tag">Business</div>
+                        <h3>Reseller Panels</h3>
+                        <p>Scale your own IPTV brand with our elite infrastructure.</p>
+                        <a href="reseller-panel.html" class="card-link">Join Program <i class="fas fa-handshake"></i></a>
+                    </div>
+                    <div class="card-visual">
+                        <i class="fas fa-chart-line visual-icon-small"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us" style="background: var(--bg-darker); padding: 120px 0;">
+        <div class="container">
+            <div class="advantage-grid">
+                <div class="advantage-text">
+                    <div class="header-badge">TRUSTED PARTNER</div>
+                    <h2 class="section-title">Why We Are The <span class="text-gradient">Best Choice</span> For You</h2>
+                    <p class="section-subtitle" style="margin-left: 0; text-align: left;">
+                        We make digital entertainment and security simple, fast, and reliable for everyone.
+                    </p>
+                    
+                    <div class="benefit-list">
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-bolt"></i></div>
+                            <div class="benefit-content">
+                                <h4>Super Fast Servers</h4>
+                                <p>Optimized network for zero lag and instant streaming.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-shield-alt"></i></div>
+                            <div class="benefit-content">
+                                <h4>Maximum Security</h4>
+                                <p>We use military-grade encryption to keep you safe.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+                            <div class="benefit-content">
+                                <h4>24/7 Live Support</h4>
+                                <p>Our team is always here to help you, any time.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-tv"></i></div>
+                            <div class="benefit-content">
+                                <h4>True 4K Quality</h4>
+                                <p>Enjoy crystal clear movies and sports in UHD.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-rocket"></i></div>
+                            <div class="benefit-content">
+                                <h4>Easy 5-Min Setup</h4>
+                                <p>No technical skills needed. Start watching instantly.</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item animate-on-scroll">
+                            <div class="benefit-icon"><i class="fas fa-globe"></i></div>
+                            <div class="benefit-content">
+                                <h4>Global Access</h4>
+                                <p>Access your favorite content from any country.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="advantage-visual animate-on-scroll">
+                    <div class="image-slider-container">
+                        <div class="image-slider" id="advantageSlider">
+                            <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" class="slide">
+                            <img src="assets/arkilo/telegram.png" alt="Arkilo Telegram" class="slide">
+                            <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" class="slide">
+                        </div>
+                        <div class="slider-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (Redesigned) -->
+    <section class="testimonials-premium section-padding" style="margin-top: 100px;">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <div class="header-badge">TESTIMONIALS</div>
+                <h2 class="section-title">What Our <span class="text-gradient">Users Say</span></h2>
+            </div>
+
+            <div class="testimonial-slider-wrapper animate-on-scroll">
+                <div class="testimonial-slider-container">
+                    <button class="slider-arrow prev" onclick="prevTestimonial()"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-main-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="testimonial-content">
+                            <p id="testimonialText">"Arkilo changed how I watch TV. The quality is incredible and I've never seen such a fast setup. It literally took 5 minutes to get everything working!"</p>
+                            <div class="testimonial-author">
+                                <img id="testimonialImage" src="assets/testimonials/sarah_johnson.png" alt="User">
+                                <div class="author-info">
+                                    <h4 id="testimonialName">Sarah Johnson</h4>
+                                    <p id="testimonialRole">Premium Subscriber</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-arrow next" onclick="nextTestimonial()"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="testimonial-dots">
+                    <span class="dot active" onclick="switchTestimonial(0)"></span>
+                    <span class="dot" onclick="switchTestimonial(1)"></span>
+                    <span class="dot" onclick="switchTestimonial(2)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Redesigned -->
+    <section class="final-cta-premium section-padding">
+        <div class="container">
+            <div class="cta-card animate-on-scroll">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Start Watching?</h2>
+                    <p class="cta-description">Join 150,000+ happy users and get instant access to the best movies, sports, and live TV today.</p>
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn btn-primary btn-glow">Get Instant Access Now <i class="fas fa-bolt"></i></a>
+                        <p class="cta-note"><i class="fas fa-shield-check"></i> 7-Day Money Back Guarantee</p>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-glow-mesh"></div>
+                    <i class="fas fa-tv"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-premium" style="background: var(--bg-darker); padding: 100px 0 50px; border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">Arkilo</a>
+                    <p style="color: var(--text-muted); margin-top: 20px;">Elite digital solutions for the bold and the visionary.</p>
+                    <div style="margin-top: 25px; display: flex; gap: 15px;">
+                        <i class="fab fa-telegram" style="font-size: 1.5rem; color: var(--primary);"></i>
+                        <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: var(--secondary);"></i>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="app-development.html">App Dev</a></li>
+                        <li><a href="rebrand.html">Rebranding</a></li>
+                        <li><a href="vpn.html">VPN Network</a></li>
+                        <li><a href="reseller-panel.html">Reseller Panel</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Direct Connect</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="https://t.me/ArkiloSupport"><i class="fab fa-telegram"></i> Telegram Support</a></li>
+                        <li><a href="https://wa.link/3uhcp3" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright" style="margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+                <div>&copy; 2026 Arkilo. All rights reserved.</div>
+                <div style="display: flex; gap: 25px;">
+                    <a href="#" style="color: var(--text-muted);">Privacy</a>
+                    <a href="#" style="color: var(--text-muted);">Terms</a>
+                    <a href="#" style="color: var(--text-muted);">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

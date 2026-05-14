@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Development | Arkilo Digital Architects</title>
+    <meta name="description"
+        content="From iOS and Android to complex backend systems. Arkilo builds custom digital solutions that scale with your business vision.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-only">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" style="height: 40px; border-radius: 8px; margin-right: 10px;">
+                Arkilo
+            </a>
+            
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="subscription.html"><i class="fas fa-tv"></i> IPTV Subscription</a></li>
+                        <li><a href="vpn.html"><i class="fas fa-shield-alt"></i> VPN Protection</a></li>
+                        <li><a href="rebrand.html"><i class="fas fa-wand-magic-sparkles"></i> App Rebranding</a></li>
+                        <li><a href="app-development.html"><i class="fas fa-code"></i> App Development</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="reseller-panel.html"><i class="fas fa-users"></i> Reseller Panel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Company Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Company <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Right Actions (Moved inside menu for mobile, pushed right on desktop) -->
+                <li class="nav-actions-container">
+                    <div class="nav-actions">
+                        <div class="lang-selector">
+                            <button class="lang-btn">
+                                <i class="fas fa-globe"></i>
+                                <span>English</span>
+                                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                            </button>
+                        </div>
+                        <a href="contact.html?subject=trial" class="btn btn-primary btn-trial">Request Trial <i class="fas fa-paper-plane"></i></a>
+                    </div>
+                </li>
+            </ul>
+            
+            <!-- Shared Language Dropdown -->
+            <div class="lang-dropdown" id="langDropdown">
+                <div class="lang-option" data-lang="en">English</div>
+                <div class="lang-option" data-lang="es">Spanish</div>
+                <div class="lang-option" data-lang="fr">French</div>
+                <div class="lang-option" data-lang="it">Italian</div>
+                <div class="lang-option" data-lang="pt">Portuguese</div>
+                <div class="lang-option" data-lang="ar">Arabic</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="header-badge">ENGINEERING EXCELLENCE</div>
+            <h1>Premium <span class="text-gradient">App Development</span></h1>
+            <p>What We Architect: Scalable, high-performance digital products that define industries and dominate markets.</p>
+        </div>
+    </header>
+
+    <!-- Services Grid -->
+    <section class="dev-services section-padding">
+        <div class="container">
+            <div class="services-premium-grid">
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">NATIVE</div>
+                    <div style="font-size: 3rem; color: #fff; margin-bottom: 20px;"><i class="fab fa-apple"></i></div>
+                    <h3>iOS Systems</h3>
+                    <p>Native Swift development for the most refined and performant Apple ecosystem apps.</p>
+                    <div class="dev-tags" style="display: flex; gap: 8px; margin-top: 15px;">
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">SwiftUI</span>
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Metal</span>
+                    </div>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge secondary">GLOBAL</div>
+                    <div style="font-size: 3rem; color: #3ddc84; margin-bottom: 20px;"><i class="fab fa-android"></i></div>
+                    <h3>Android Systems</h3>
+                    <p>Kotlin-based native applications built for massive scale across the Android global market.</p>
+                    <div class="dev-tags" style="display: flex; gap: 8px; margin-top: 15px;">
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Kotlin</span>
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Compose</span>
+                    </div>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">VERSATILE</div>
+                    <div style="font-size: 3rem; color: #61dbfb; margin-bottom: 20px;"><i class="fab fa-react"></i></div>
+                    <h3>Cross-Platform</h3>
+                    <p>High-fidelity React Native and Flutter solutions that feel native but reach more users.</p>
+                    <div class="dev-tags" style="display: flex; gap: 8px; margin-top: 15px;">
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">React Native</span>
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Flutter</span>
+                    </div>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge secondary">SCALABLE</div>
+                    <div style="font-size: 3rem; color: var(--primary); margin-bottom: 20px;"><i class="fas fa-server"></i></div>
+                    <h3>Cloud Backend</h3>
+                    <p>Secure, distributed systems that power millions of requests with zero downtime.</p>
+                    <div class="dev-tags" style="display: flex; gap: 8px; margin-top: 15px;">
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Node.js</span>
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">AWS</span>
+                    </div>
+                </div>
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">ENTERPRISE</div>
+                    <div style="font-size: 3rem; color: var(--secondary); margin-bottom: 20px;"><i class="fas fa-chart-pie"></i></div>
+                    <h3>Admin Hubs</h3>
+                    <p>Comprehensive data control centers to manage your entire digital business from one place.</p>
+                    <div class="dev-tags" style="display: flex; gap: 8px; margin-top: 15px;">
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Next.js</span>
+                        <span style="font-size: 0.7rem; background: rgba(255,255,255,0.05); padding: 4px 8px; border-radius: 4px;">Analytics</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Timeline -->
+    <section class="dev-workflow section-padding" style="background: rgba(255,255,255,0.01);">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2 class="section-title">The <span class="text-gradient">Roadmap</span></h2>
+            </div>
+            
+            <div class="creative-roadmap" style="max-width: 900px; margin: 80px auto; position: relative; padding: 40px 0;">
+                <!-- Central Circuit Line -->
+                <div style="position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, transparent, var(--primary), var(--secondary), var(--emerald), transparent); transform: translateX(-50%); opacity: 0.3;"></div>
+
+                <!-- Step 01 (Left) -->
+                <div class="roadmap-item" style="display: flex; justify-content: flex-end; width: 50%; padding-right: 50px; margin-bottom: 60px; position: relative;">
+                    <div style="text-align: right;">
+                        <span style="font-size: 0.7rem; color: var(--primary); font-weight: 800; letter-spacing: 2px;">PHASE 01</span>
+                        <h4 style="font-size: 1.5rem; margin: 10px 0;">Consultation</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Vision alignment and tech gathering.</p>
+                    </div>
+                    <div style="position: absolute; right: -11px; top: 10px; width: 20px; height: 20px; background: #1A1921; border: 4px solid var(--primary); border-radius: 50%; box-shadow: 0 0 15px var(--primary-glow); z-index: 5;"></div>
+                </div>
+
+                <!-- Step 02 (Right) -->
+                <div class="roadmap-item" style="display: flex; justify-content: flex-start; width: 50%; margin-left: 50%; padding-left: 50px; margin-bottom: 60px; position: relative;">
+                    <div style="position: absolute; left: -11px; top: 10px; width: 20px; height: 20px; background: #1A1921; border: 4px solid var(--secondary); border-radius: 50%; box-shadow: 0 0 15px var(--secondary-glow); z-index: 5;"></div>
+                    <div>
+                        <span style="font-size: 0.7rem; color: var(--secondary); font-weight: 800; letter-spacing: 2px;">PHASE 02</span>
+                        <h4 style="font-size: 1.5rem; margin: 10px 0;">Architecture</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Data flow and hierarchy mapping.</p>
+                    </div>
+                </div>
+
+                <!-- Step 03 (Left) -->
+                <div class="roadmap-item" style="display: flex; justify-content: flex-end; width: 50%; padding-right: 50px; margin-bottom: 60px; position: relative;">
+                    <div style="text-align: right;">
+                        <span style="font-size: 0.7rem; color: var(--emerald); font-weight: 800; letter-spacing: 2px;">PHASE 03</span>
+                        <h4 style="font-size: 1.5rem; margin: 10px 0;">UI/UX Design</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Crafting premium IPTV interfaces.</p>
+                    </div>
+                    <div style="position: absolute; right: -11px; top: 10px; width: 20px; height: 20px; background: #1A1921; border: 4px solid var(--emerald); border-radius: 50%; box-shadow: 0 0 15px rgba(52,211,153,0.4); z-index: 5;"></div>
+                </div>
+
+                <!-- Step 04 (Right) -->
+                <div class="roadmap-item" style="display: flex; justify-content: flex-start; width: 50%; margin-left: 50%; padding-left: 50px; margin-bottom: 60px; position: relative;">
+                    <div style="position: absolute; left: -11px; top: 10px; width: 20px; height: 20px; background: #1A1921; border: 4px solid var(--primary); border-radius: 50%; box-shadow: 0 0 15px var(--primary-glow); z-index: 5;"></div>
+                    <div>
+                        <span style="font-size: 0.7rem; color: var(--primary); font-weight: 800; letter-spacing: 2px;">PHASE 04</span>
+                        <h4 style="font-size: 1.5rem; margin: 10px 0;">Engineering</h4>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Modular code for massive scale.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <style>
+                @media (max-width: 768px) {
+                    .creative-roadmap::before { left: 20px !important; }
+                    .roadmap-item { width: 100% !important; margin-left: 0 !important; padding-left: 50px !important; padding-right: 0 !important; justify-content: flex-start !important; text-align: left !important; }
+                    .roadmap-item div { text-align: left !important; }
+                    .roadmap-item div:nth-child(2) { left: 10px !important; right: auto !important; }
+                    div[style*="left: 50%"] { left: 20px !important; transform: none !important; }
+                }
+            </style>
+        </div>
+    </section>
+
+    <!-- Portfolio Showcase -->
+    <section class="portfolio-premium section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2 class="section-title">High-Fidelity <span class="text-gradient">Showcase</span></h2>
+                <p class="premium-text">Peek into our gallery of recently launched flagship products.</p>
+            </div>
+
+            <div class="services-premium-grid" style="margin-top: 60px;">
+                <!-- Arkilo Cinema -->
+                <div class="vpn-premium-card animate-on-scroll" style="padding: 0; overflow: hidden; border-radius: 32px; background: rgba(36, 35, 46, 0.4);">
+                    <div class="portfolio-visual" style="height: 320px; position: relative; overflow: hidden; background: #000;">
+                        <img src="tivimate_assets/ggye.jpg" alt="Arkilo Cinema" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent, rgba(26,25,33,1));"></div>
+                        <div style="position: absolute; top: 20px; right: 20px; background: var(--primary); color: #1A1921; padding: 5px 15px; border-radius: 20px; font-weight: 800; font-size: 0.7rem;">IPTV ENGINE</div>
+                    </div>
+                    <div style="padding: 30px; margin-top: -60px; position: relative; z-index: 2;">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Arkilo Cinema UI</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">Custom 4K VOD interface with fluid animations and Netflix-style navigation.</p>
+                        <div style="display: flex; gap: 8px;">
+                            <span style="font-size: 0.65rem; color: var(--primary); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">4K HDR</span>
+                            <span style="font-size: 0.65rem; color: var(--primary); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">Low Latency</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Stream Hub -->
+                <div class="vpn-premium-card animate-on-scroll" style="padding: 0; overflow: hidden; border-radius: 32px; background: rgba(36, 35, 46, 0.4);">
+                    <div class="portfolio-visual" style="height: 320px; position: relative; overflow: hidden; background: #000;">
+                        <img src="smarters_assets/new_first_smarters.jpg" alt="Live Stream Hub" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent, rgba(26,25,33,1));"></div>
+                        <div style="position: absolute; top: 20px; right: 20px; background: var(--secondary); color: white; padding: 5px 15px; border-radius: 20px; font-weight: 800; font-size: 0.7rem;">MULTI-SCREEN</div>
+                    </div>
+                    <div style="padding: 30px; margin-top: -60px; position: relative; z-index: 2;">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Titan Stream Hub</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">A high-performance live TV aggregator with multi-screen support.</p>
+                        <div style="display: flex; gap: 8px;">
+                            <span style="font-size: 0.65rem; color: var(--secondary); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">EPG Core</span>
+                            <span style="font-size: 0.65rem; color: var(--secondary); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">SwiftUI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admin Panel -->
+                <div class="vpn-premium-card animate-on-scroll" style="padding: 0; overflow: hidden; border-radius: 32px; background: rgba(36, 35, 46, 0.4);">
+                    <div class="portfolio-visual" style="height: 320px; position: relative; overflow: hidden; background: #000;">
+                        <img src="xciptv_assets/new_first.jpg" alt="Stream Control" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                        <div style="position: absolute; inset: 0; background: linear-gradient(to bottom, transparent, rgba(26,25,33,1));"></div>
+                        <div style="position: absolute; top: 20px; right: 20px; background: var(--emerald); color: #1A1921; padding: 5px 15px; border-radius: 20px; font-weight: 800; font-size: 0.7rem;">CONTROL HUB</div>
+                    </div>
+                    <div style="padding: 30px; margin-top: -60px; position: relative; z-index: 2;">
+                        <h3 style="font-size: 1.4rem; margin-bottom: 10px;">Stream Control Center</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">The backend brain. Manage millions of users with real-time stats.</p>
+                        <div style="display: flex; gap: 8px;">
+                            <span style="font-size: 0.65rem; color: var(--emerald); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">Node.js</span>
+                            <span style="font-size: 0.65rem; color: var(--emerald); border: 1px solid var(--border-subtle); padding: 3px 10px; border-radius: 4px;">Real-time</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-premium" style="background: var(--bg-darker); padding: 100px 0 50px; border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">Arkilo</a>
+                    <p style="color: var(--text-muted); margin-top: 20px;">Elite digital solutions for the bold and the visionary.</p>
+                    <div style="margin-top: 25px; display: flex; gap: 15px;">
+                        <i class="fab fa-telegram" style="font-size: 1.5rem; color: var(--primary);"></i>
+                        <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: var(--secondary);"></i>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="app-development.html">App Dev</a></li>
+                        <li><a href="rebrand.html">Rebranding</a></li>
+                        <li><a href="vpn.html">VPN Network</a></li>
+                        <li><a href="reseller-panel.html">Reseller Panel</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Direct Connect</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="https://t.me/ArkiloSupport"><i class="fab fa-telegram"></i> Telegram Support</a></li>
+                        <li><a href="https://wa.link/3uhcp3" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright" style="margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+                <div>&copy; 2026 Arkilo. All rights reserved.</div>
+                <div style="display: flex; gap: 25px;">
+                    <a href="#" style="color: var(--text-muted);">Privacy</a>
+                    <a href="#" style="color: var(--text-muted);">Terms</a>
+                    <a href="#" style="color: var(--text-muted);">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

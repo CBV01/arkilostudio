@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTV Subscription | Arkilo Premium Streaming</title>
+    <meta name="description"
+        content="Stream over 10,000+ live channels and 40,000+ VOD in stunning 4K. Arkilo provides the most reliable IPTV service with 99.9% uptime.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-only">
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/arkilo/logo.jpg" alt="Arkilo Logo" style="height: 40px; border-radius: 8px; margin-right: 10px;">
+                Arkilo
+            </a>
+            
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle active">Solutions <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="subscription.html"><i class="fas fa-tv"></i> IPTV Subscription</a></li>
+                        <li><a href="vpn.html"><i class="fas fa-shield-alt"></i> VPN Protection</a></li>
+                        <li><a href="rebrand.html"><i class="fas fa-wand-magic-sparkles"></i> App Rebranding</a></li>
+                        <li><a href="app-development.html"><i class="fas fa-code"></i> App Development</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Business <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="reseller-panel.html"><i class="fas fa-users"></i> Reseller Panel</a></li>
+                    </ul>
+                </li>
+
+                <!-- Company Dropdown -->
+                <li class="nav-item-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Company <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                    </ul>
+                </li>
+                
+                <!-- Right Actions (Moved inside menu for mobile, pushed right on desktop) -->
+                <li class="nav-actions-container">
+                    <div class="nav-actions">
+                        <div class="lang-selector">
+                            <button class="lang-btn">
+                                <i class="fas fa-globe"></i>
+                                <span>English</span>
+                                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                            </button>
+                        </div>
+                        <a href="contact.html?subject=trial" class="btn btn-primary btn-trial">Request Trial <i class="fas fa-paper-plane"></i></a>
+                    </div>
+                </li>
+            </ul>
+            
+            <!-- Shared Language Dropdown -->
+            <div class="lang-dropdown" id="langDropdown">
+                <div class="lang-option" data-lang="en">English</div>
+                <div class="lang-option" data-lang="es">Spanish</div>
+                <div class="lang-option" data-lang="fr">French</div>
+                <div class="lang-option" data-lang="it">Italian</div>
+                <div class="lang-option" data-lang="pt">Portuguese</div>
+                <div class="lang-option" data-lang="ar">Arabic</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="header-badge">ULTRA STREAMING</div>
+            <h1>Unlimited <span class="text-gradient">Entertainment</span></h1>
+            <p>Access the world's most comprehensive IPTV library. 10,000+ Live Channels and 40,000+ VODs in crystal clear 4K resolution.</p>
+        </div>
+    </header>
+
+    <!-- Features Banner -->
+    <section class="streaming-features-premium section-padding">
+        <div class="container">
+            <div class="services-premium-grid">
+                <!-- Premium Quality -->
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge">QUALITY</div>
+                    <div class="vpn-visual">
+                        <div class="carousel-container" style="background: rgba(245, 195, 82, 0.05); display: flex; align-items: center; justify-content: center; height: 180px;">
+                            <i class="fas fa-tv" style="font-size: 4rem; color: var(--primary);"></i>
+                        </div>
+                    </div>
+                    <div class="vpn-info" style="text-align: center;">
+                        <h3>Premium Quality</h3>
+                        <p>Experience cinema-grade entertainment with native 4K, FHD, and 8K playback support on all streams.</p>
+                    </div>
+                </div>
+
+                <!-- Elite Support -->
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge secondary">SUPPORT</div>
+                    <div class="vpn-visual">
+                        <div class="carousel-container" style="background: rgba(239, 109, 112, 0.05); display: flex; align-items: center; justify-content: center; height: 180px;">
+                            <i class="fas fa-headset" style="font-size: 4rem; color: var(--secondary);"></i>
+                        </div>
+                    </div>
+                    <div class="vpn-info" style="text-align: center;">
+                        <h3>Elite Support</h3>
+                        <p>Our dedicated technical team is available 24/7 to provide expert assistance and ensure zero downtime.</p>
+                    </div>
+                </div>
+
+                <!-- Universal Access -->
+                <div class="vpn-premium-card animate-on-scroll">
+                    <div class="card-badge" style="background: rgba(52, 211, 153, 0.1); color: var(--emerald);">ACCESS</div>
+                    <div class="vpn-visual">
+                        <div class="carousel-container" style="background: rgba(52, 211, 153, 0.05); display: flex; align-items: center; justify-content: center; height: 180px;">
+                            <i class="fas fa-mobile-alt" style="font-size: 4rem; color: var(--emerald);"></i>
+                        </div>
+                    </div>
+                    <div class="vpn-info" style="text-align: center;">
+                        <h3>Universal Access</h3>
+                        <p>Stream your favorite content anywhere. Fully compatible with Android, iOS, Smart TVs, and PC.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Sections -->
+    <section class="pricing-plans section-padding">
+        <div class="container">
+            <div class="section-header text-center animate-on-scroll">
+                <h2 class="section-title">Choose Your <span class="text-gradient">Access Tier</span></h2>
+            </div>
+
+            <!-- 1 Connection -->
+            <div class="connection-group">
+                <div class="group-header animate-on-scroll">
+                    <i class="fas fa-user"></i> 1 Connection Plans
+                </div>
+                <div class="subscription-grid">
+                    <!-- 1 Month -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>1 Month</h3>
+                        <div class="sub-price">$20</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 10,000+ Channels</li>
+                            <li><i class="fas fa-check"></i> 40,000+ VODs</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                            <li><i class="fas fa-check"></i> Anti-Freezing Tech</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 3 Months -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>3 Months</h3>
+                        <div class="sub-price">$40</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 10,000+ Channels</li>
+                            <li><i class="fas fa-check"></i> 40,000+ VODs</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                            <li><i class="fas fa-check"></i> Priority Servers</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 6 Months -->
+                    <div class="sub-card featured animate-on-scroll">
+                        <div class="card-badge popular">MOST POPULAR</div>
+                        <h3>6 Months</h3>
+                        <div class="sub-price">$75</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-star"></i> 10,000+ Channels</li>
+                            <li><i class="fas fa-star"></i> 40,000+ VODs</li>
+                            <li><i class="fas fa-star"></i> 4K/FHD Quality</li>
+                            <li><i class="fas fa-star"></i> Elite Support 24/7</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 12 Months -->
+                    <div class="sub-card animate-on-scroll">
+                        <div class="card-badge best-value">BEST VALUE</div>
+                        <h3>12 Months</h3>
+                        <div class="sub-price">$125</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-gem"></i> 10,000+ Channels</li>
+                            <li><i class="fas fa-gem"></i> 40,000+ VODs</li>
+                            <li><i class="fas fa-gem"></i> 4K/FHD Quality</li>
+                            <li><i class="fas fa-gem"></i> Max Network Priority</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 Connections -->
+            <div class="connection-group secondary">
+                <div class="group-header animate-on-scroll">
+                    <i class="fas fa-users"></i> 2 Connections Plans
+                </div>
+                <div class="subscription-grid">
+                    <!-- 1 Month -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>1 Month</h3>
+                        <div class="sub-price">$35</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 2 Connections</li>
+                            <li><i class="fas fa-check"></i> All 1-Cr Features</li>
+                            <li><i class="fas fa-check"></i> Multi-Room Sync</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 3 Months -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>3 Months</h3>
+                        <div class="sub-price">$55</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 2 Connections</li>
+                            <li><i class="fas fa-check"></i> All 1-Cr Features</li>
+                            <li><i class="fas fa-check"></i> Multi-Room Sync</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 6 Months -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>6 Months</h3>
+                        <div class="sub-price">$90</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 2 Connections</li>
+                            <li><i class="fas fa-check"></i> All 1-Cr Features</li>
+                            <li><i class="fas fa-check"></i> Multi-Room Sync</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                    <!-- 12 Months -->
+                    <div class="sub-card animate-on-scroll">
+                        <h3>12 Months</h3>
+                        <div class="sub-price">$140</div>
+                        <ul class="sub-features">
+                            <li><i class="fas fa-check"></i> 2 Connections</li>
+                            <li><i class="fas fa-check"></i> All 1-Cr Features</li>
+                            <li><i class="fas fa-check"></i> Multi-Room Sync</li>
+                            <li><i class="fas fa-check"></i> 4K/FHD Quality</li>
+                        </ul>
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn-sub-action">Subscribe Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta-premium section-padding">
+        <div class="container">
+            <div class="cta-card animate-on-scroll">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Start Streaming?</h2>
+                    <p class="cta-description">Join the elite community of 150K+ users who trust Arkilo for their daily entertainment.</p>
+                    <div class="cta-actions">
+                        <a href="https://t.me/+mQYF7ZY-6wM2Yjk0" target="_blank" class="btn btn-primary btn-glow">Get Instant Access <i class="fas fa-play"></i></a>
+                        <p class="cta-note">Activation usually takes less than 15 minutes.</p>
+                    </div>
+                </div>
+                <div class="cta-visual">
+                    <div class="cta-glow-mesh"></div>
+                    <i class="fas fa-tv"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-premium" style="background: var(--bg-darker); padding: 100px 0 50px; border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">Arkilo</a>
+                    <p style="color: var(--text-muted); margin-top: 20px;">Elite digital solutions for the bold and the visionary.</p>
+                    <div style="margin-top: 25px; display: flex; gap: 15px;">
+                        <i class="fab fa-telegram" style="font-size: 1.5rem; color: var(--primary);"></i>
+                        <i class="fab fa-whatsapp" style="font-size: 1.5rem; color: var(--secondary);"></i>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="app-development.html">App Dev</a></li>
+                        <li><a href="rebrand.html">Rebranding</a></li>
+                        <li><a href="vpn.html">VPN Network</a></li>
+                        <li><a href="reseller-panel.html">Reseller Panel</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Direct Connect</h4>
+                    <ul class="footer-links" style="margin-top: 20px;">
+                        <li><a href="https://t.me/ArkiloSupport"><i class="fab fa-telegram"></i> Telegram Support</a></li>
+                        <li><a href="https://wa.link/3uhcp3" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="copyright" style="margin-top: 60px; padding-top: 30px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+                <div>&copy; 2026 Arkilo. All rights reserved.</div>
+                <div style="display: flex; gap: 25px;">
+                    <a href="#" style="color: var(--text-muted);">Privacy</a>
+                    <a href="#" style="color: var(--text-muted);">Terms</a>
+                    <a href="#" style="color: var(--text-muted);">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
